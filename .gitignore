@@ -1,0 +1,8 @@
+
+target/
+
+indexDir/
+
+.vscode/
+*.log
+.DS_Store
